@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+*.jpg
+*.png
+*.jpeg
+temp_*
+final_*
+t_*
+f_*
+history.json

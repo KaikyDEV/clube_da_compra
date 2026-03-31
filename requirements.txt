@@ -1,0 +1,9 @@
+python-dotenv
+requests
+Pillow
+cloudinary
+playwright
+selenium
+beautifulsoup4
+cloudscraper
+tenacity
